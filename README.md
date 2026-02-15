@@ -1,4 +1,4 @@
-# Exam Sync Pro
+# Proctor AI
 
 A proctored examination platform that combines real-time monitoring, evidence capture, and post-exam review. The goal is to make technical rounds fair by discouraging cheating and giving deserving candidates a level playing field.
 
@@ -91,6 +91,8 @@ backend/   -> calibration, proctoring engine, event server
 - **Event logs**: `backend/events/`
 
 These assets can be reviewed after the exam to verify suspicious behavior.
+
+⚠️ **Note:** AI-based remote access fallback requires setting your own `GENAI_API_KEY` environment variable.
 
 ## Future Improvements
 
