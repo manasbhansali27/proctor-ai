@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pkl
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Runtime
+logs/
+backend/recordings/
+backend/events/
+
+# Models & Profiles
+backend/profiles/
+
+# VSCode
+.vscode/
+
+# Environment files
+.env

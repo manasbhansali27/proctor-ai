@@ -1,0 +1,38 @@
+.calib-overlay {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(1200px 700px at 15% 10%, #3a2f6b55, transparent 70%),
+              radial-gradient(900px 600px at 85% 15%, #b9654255, transparent 65%),
+              #0f111f;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calib-center {
+  text-align: center;
+  color: #f2f4f9;
+}
+
+.loading-text {
+  margin-top: 12px;
+  color: #c8cde0;
+  font-size: 1.1rem;
+}
+
+/* Circle Loader */
+.loader {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(107, 75, 194, 0.6);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

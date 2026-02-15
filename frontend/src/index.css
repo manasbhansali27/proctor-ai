@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 35% 95%;
+    --foreground: 222 18% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 22% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 22% 16%;
+
+    --primary: 262 44% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 90%;
+    --secondary-foreground: 222 22% 16%;
+
+    --muted: 210 20% 92%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 18 78% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 16% 84%;
+    --input: 210 16% 84%;
+    --ring: 262 44% 42%;
+
+    --radius: 1rem;
+
+    --calibration-dot: 262 44% 42%;
+    --calibration-glow: 262 44% 42%;
+  }
+
+  .dark {
+    --background: 225 20% 12%;
+    --foreground: 210 40% 98%;
+
+    --card: 224 71% 4%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 262 44% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 18 78% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 262 44% 52%;
+
+    --calibration-dot: 262 44% 52%;
+    --calibration-glow: 262 44% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Space Grotesk", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    background-image:
+      radial-gradient(1100px 600px at 15% 5%, hsl(262 60% 88% / 0.55), transparent 70%),
+      radial-gradient(900px 500px at 85% 10%, hsl(18 80% 88% / 0.55), transparent 65%),
+      radial-gradient(700px 450px at 50% 100%, hsl(210 30% 90% / 0.6), transparent 70%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3 {
+    font-family: "Fraunces", "Space Grotesk", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply min-h-screen w-full flex items-center justify-center p-6;
+  }
+
+  .surface-card {
+    @apply w-full rounded-2xl border bg-card/90 p-8 shadow-xl backdrop-blur;
+  }
+
+  .section-title {
+    @apply text-2xl md:text-3xl font-semibold tracking-tight;
+  }
+
+  .section-subtitle {
+    @apply text-base md:text-lg text-muted-foreground;
+  }
+
+  .info-strip {
+    @apply rounded-xl border bg-white/70 p-4 text-sm text-muted-foreground;
+  }
+}
